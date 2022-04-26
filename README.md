@@ -27,3 +27,5 @@ Install the pinned late-2022 toolchain:
 python -m pip install --upgrade pip
 python -m pip install -r requirements-dev.txt
 ```
+
+See [the curriculum](docs/curriculum.md) for the recommended learning order.
