@@ -1,0 +1,4 @@
+transaction_id,spent_on,description,amount,category
+tx-001,2022-05-02,Groceries,64.25,Food
+tx-002,2022-05-04,Bus pass,25.00,Transport
+tx-003,2022-05-09,Coffee,4.50,Uncategorized
