@@ -16,3 +16,16 @@ their original identifiers.
 `budgets.json` inside a caller-selected directory. Import skips transaction IDs
 that are already present, so the same statement can be imported again without
 duplicating expenses.
+
+## Commands
+
+```shell
+expense-tracker --data-dir .expense-data import data/expense_import.csv
+expense-tracker --data-dir .expense-data list
+expense-tracker --data-dir .expense-data categorize tx-003 Dining
+expense-tracker --data-dir .expense-data summarize
+expense-tracker --data-dir .expense-data export reports/summary.json
+```
+
+Commands return `0` for success, `1` when a requested transaction is missing,
+and `2` when stored data or input files are invalid.
